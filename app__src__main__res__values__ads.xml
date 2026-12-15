@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- YOUR REAL ADMOB IDS. Change them only here. -->
+<resources>
+    <string name="admob_app_id" translatable="false">ca-app-pub-9345663212016985~1630772592</string>
+    <string name="ad_banner" translatable="false">ca-app-pub-9345663212016985/5507567721</string>
+    <string name="ad_interstitial" translatable="false">ca-app-pub-9345663212016985/4486450890</string>
+    <string name="ad_rewarded" translatable="false">ca-app-pub-9345663212016985/5352810003</string>
+</resources>
